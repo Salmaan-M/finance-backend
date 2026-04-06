@@ -114,6 +114,13 @@ npm test
 - Run `Auth -> Login` first to auto-store `token`.
 - Set `userId` and `recordId` variables for update/delete requests.
 
+## API Documentation
+
+- Postman collection is available in this repository as `Finance-Backend.postman_collection.json`.
+- Import the collection into Postman to test all endpoints.
+- Set `baseUrl` to your running API URL (for local: `http://localhost:5000`).
+- Run `Auth -> Login` first so the `token` variable is auto-filled for protected routes.
+
 ## Validation and Error Handling
 
 - Required fields are validated for auth and record creation
